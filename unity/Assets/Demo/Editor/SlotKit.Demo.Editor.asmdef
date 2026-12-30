@@ -1,0 +1,5 @@
+{
+    "name": "SlotKit.Demo.Editor",
+    "references": ["SlotKit.Rules", "SlotKit.Parts", "SlotKit.Editor"],
+    "includePlatforms": ["Editor"]
+}

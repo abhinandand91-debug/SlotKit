@@ -1,0 +1,7 @@
+{
+    "name": "SlotKit.Rules",
+    "rootNamespace": "SlotKit",
+    "references": [],
+    "autoReferenced": true,
+    "noEngineReferences": true
+}

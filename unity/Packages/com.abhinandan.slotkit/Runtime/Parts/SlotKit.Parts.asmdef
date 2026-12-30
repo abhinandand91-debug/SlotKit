@@ -1,0 +1,6 @@
+{
+    "name": "SlotKit.Parts",
+    "rootNamespace": "SlotKit",
+    "references": ["SlotKit.Rules", "UnityEngine.UI", "Unity.TextMeshPro"],
+    "autoReferenced": true
+}

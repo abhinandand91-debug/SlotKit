@@ -1,0 +1,48 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 64d8b59af77c74a659659fd99dd11d28, type: 3}
+  m_Name: FruitSymbolArt
+  m_EditorClassIdentifier: SlotKit.Parts::SlotKit.SymbolArt
+  pictures:
+  - symbolId: bar
+    sprite: {fileID: 21300000, guid: e9d5c45656c8044488a48721171af1ae, type: 3}
+    model: {fileID: 0}
+  - symbolId: bell
+    sprite: {fileID: 21300000, guid: 0d8d696c0f35f4aa896fb1158bef3a37, type: 3}
+    model: {fileID: 0}
+  - symbolId: cherry
+    sprite: {fileID: 21300000, guid: 573b7ceef7bd14f17af3ebd93d01e269, type: 3}
+    model: {fileID: 0}
+  - symbolId: chest
+    sprite: {fileID: 21300000, guid: b647d53f6e5ae4120874efa2e737c69e, type: 3}
+    model: {fileID: 0}
+  - symbolId: diamond
+    sprite: {fileID: 21300000, guid: 69cdac0928df749dbba80dfb9eb6dc13, type: 3}
+    model: {fileID: 0}
+  - symbolId: grape
+    sprite: {fileID: 21300000, guid: f07f0cbc5e41b49d59bca069848603d2, type: 3}
+    model: {fileID: 0}
+  - symbolId: lemon
+    sprite: {fileID: 21300000, guid: 8a40734cbe7264c58a1dd7e200ba5624, type: 3}
+    model: {fileID: 0}
+  - symbolId: orange
+    sprite: {fileID: 21300000, guid: ce82ffbed7a6448e990d3fbb47dfb743, type: 3}
+    model: {fileID: 0}
+  - symbolId: seven
+    sprite: {fileID: 21300000, guid: c44a3ebb6685d47e29657df7ab9acc9a, type: 3}
+    model: {fileID: 0}
+  - symbolId: star
+    sprite: {fileID: 21300000, guid: ded40264c739c415b9a2eb44a0789a1e, type: 3}
+    model: {fileID: 0}
+  - symbolId: wild
+    sprite: {fileID: 21300000, guid: 3ad39b7db2d864c559f64d38d63ce1b3, type: 3}
+    model: {fileID: 0}

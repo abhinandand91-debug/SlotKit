@@ -1,0 +1,35 @@
+# Unity
+/unity/Library/
+/unity/Temp/
+/unity/Obj/
+/unity/obj/
+/unity/Logs/
+/unity/UserSettings/
+/unity/Assets/InitTestScene*
+/unity/Build/
+/unity/Builds/
+*.csproj
+*.sln
+*.slnx
+!/tools/MachineTool/MachineTool.csproj
+
+# Cocos Creator
+/cocos/library/
+/cocos/temp/
+/cocos/local/
+/cocos/build/
+/cocos/profiles/
+/cocos/native/
+
+# Tools
+node_modules/
+/tools/MachineTool/bin/
+/tools/MachineTool/obj/
+
+# Editors, keys and system files
+.idea/
+.vs/
+.vscode/
+.DS_Store
+.env
+*.keystore

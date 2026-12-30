@@ -1,0 +1,28 @@
+{
+  "package_version": 2,
+  "version": "0.1.0",
+  "name": "slotkit-tools",
+  "description": "Creates and checks SlotKit slot machines",
+  "main": "./main.js",
+  "editor": ">=3.8.0",
+  "panels": {
+    "default": {
+      "title": "New Slot Machine",
+      "type": "simple",
+      "main": "./panel/index.js",
+      "size": { "width": 440, "height": 300, "min-width": 400, "min-height": 280 }
+    }
+  },
+  "contributions": {
+    "menu": [
+      { "path": "SlotKit", "label": "New Slot Machine...", "message": "open-new-machine" },
+      { "path": "SlotKit", "label": "Check Machine Files", "message": "check-machines" }
+    ],
+    "messages": {
+      "open-new-machine": { "methods": ["openNewMachine"] },
+      "check-machines": { "methods": ["checkMachines"] },
+      "list-templates": { "methods": ["listTemplates"] },
+      "create-machine": { "methods": ["createMachine"] }
+    }
+  }
+}

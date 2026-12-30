@@ -1,0 +1,7 @@
+{
+    "name": "SlotKit.Editor",
+    "rootNamespace": "SlotKit.Editor",
+    "references": ["SlotKit.Rules", "SlotKit.Parts", "UnityEngine.UI", "Unity.TextMeshPro"],
+    "includePlatforms": ["Editor"],
+    "autoReferenced": false
+}

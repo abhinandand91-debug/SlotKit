@@ -1,0 +1,25 @@
+{
+  "name": "SlotKitCocos",
+  "uuid": "172c18d2-ee75-581d-b4cd-88ee2c21b532",
+  "creator": {
+    "version": "3.8.8"
+  },
+  "private": true,
+  "scripts": {
+    "test": "vitest run",
+    "typecheck": "tsc -p tsconfig.logic.json",
+    "typecheck:cocos": "tsc -p tsconfig.json --noEmit",
+    "lint": "eslint assets tests tools vitest.config.mts eslint.config.mjs",
+    "check": "npm run typecheck && npm run lint && npm test"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.39.5",
+    "@types/node": "^22.10.0",
+    "eslint": "^9.39.5",
+    "globals": "^15.15.0",
+    "prettier": "^3.9.10",
+    "typescript": "^5.4.5",
+    "typescript-eslint": "^8.72.1",
+    "vitest": "^2.1.9"
+  }
+}

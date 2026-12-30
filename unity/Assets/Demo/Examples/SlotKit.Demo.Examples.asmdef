@@ -1,0 +1,4 @@
+{
+    "name": "SlotKit.Demo.Examples",
+    "references": ["SlotKit.Rules", "SlotKit.Parts"]
+}
