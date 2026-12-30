@@ -65,3 +65,9 @@ Then:
 - This is version 0.1.0. It is tested in the Unity editor and with a Cocos web build, but not yet on phones.
 - The layout is made for landscape screens. Saving the balance and autoplay are not included yet.
 - SlotKit is for play-money games. It is not certified for gambling with real money.
+
+## Licence
+
+SlotKit has the [MIT licence](LICENSE). You may use it in your own games, also in paid ones. Keep the licence file with the SlotKit code.
+
+The folder `unity/Assets/ThirdParty/TextMesh Pro` comes from Unity and has its own licences. It is only there for the demo project.
