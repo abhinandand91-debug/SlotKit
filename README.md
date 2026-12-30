@@ -1,17 +1,40 @@
 # SlotKit
 
-Drag-and-drop parts for slot games, for **Unity** and **Cocos Creator**.
-
-You describe a machine in one small text file. The same file gives the same game in both engines: same reels, same wins, same payout.
-
-- **Ready to play.** Four demo games: 3x3, 5x3, 5x3 with free spins, jackpots and a bonus game, and the same in 3D.
-- **Small parts.** Each part does one job. Delete the ones you do not need; the rest keeps working.
-- **Clear mistakes.** A wrong machine file tells you what to fix, for example: *Reel 3 has 2 symbols, but needs at least 3, one for each row.*
-- **No other plugins needed.**
-
-SlotKit is for play-money games. It is not certified for gambling with real money.
+**Build a slot game in Unity or Cocos Creator from ready-made parts, without writing the reels, wins and payouts yourself.**
 
 ![3D reels with a winning line](docs/images/fruit-5x3-3d.png)
+
+## What it does
+
+SlotKit gives you a complete, working slot machine made of small parts: reels, spin button, bet, balance, win lines, sounds, free spins, jackpots and a bonus game.
+
+You describe your machine in one text file: its symbols, reels, pays and bets. Unity and Cocos Creator read the same file and give the same game, with the same reels, the same wins and the same payout.
+
+## How it helps you
+
+| Without SlotKit | With SlotKit |
+| --- | --- |
+| You write reel movement, win lines and bets first | Choose **New Slot Machine**, type a name and press Play |
+| You search for the reason when nothing works | It tells you what to fix: *Reel 3 has 2 symbols, but needs at least 3, one for each row.* |
+| You guess how much your game pays back | You measure it with one button in Unity, or one command |
+| You write the rules again for the other engine | You use the same machine file in both |
+| Changing one thing breaks another | Each part does one job. Delete the ones you do not need |
+
+The code is written to be read. Classes are small, names say what they mean, and comments explain why. If you are new to game development, you can follow it and learn from it.
+
+## What you get
+
+- **Four demo games:** 3x3, 5x3, 5x3 with free spins, jackpots and a bonus game, and the same in 3D
+- **Flat and 3D reels**
+- **Editor menus** that create machines and check them for mistakes
+- **Your own look:** swap in your pictures and sounds
+- **Your own rules:** a guide with a complete example add-on
+- **Automatic tests:** both engines must reproduce the same 4,500 recorded spins
+- **No paid assets or extra plugins needed**
+
+| Classic 3x3 | Bonus game |
+| --- | --- |
+| ![A 3x3 machine with a win](docs/images/classic-3x3.png) | ![The bonus game with nine boxes](docs/images/bonus-game.png) |
 
 ## Start here
 
@@ -36,3 +59,9 @@ Then:
 | `shared/` | Machine files, art and sounds that both engines use |
 | `tools/` | Checks machine files and measures payouts without opening an engine |
 | `docs/` | The guides |
+
+## Good to know
+
+- This is version 0.1.0. It is tested in the Unity editor and with a Cocos web build, but not yet on phones.
+- The layout is made for landscape screens. Saving the balance and autoplay are not included yet.
+- SlotKit is for play-money games. It is not certified for gambling with real money.
